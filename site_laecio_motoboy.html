@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laecio Motoboy | Coletas e Entregas em Vitória da Conquista</title>
+    <meta name="description" content="Serviço de motoboy rápido, seguro e de confiança em Vitória da Conquista - BA. Coletas, entregas de encomendas e documentos.">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- FontAwesome para Ícones -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Configuração de Cores -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['Poppins', 'sans-serif'], },
+                    colors: {
+                        brand: { red: '#E6152B', dark: '#0A0A0A', gray: '#1A1A1A' }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        .hero-pattern {
+            background-image: linear-gradient(rgba(10, 10, 10, 0.85), rgba(10, 10, 10, 0.95)), url('https://images.unsplash.com/photo-1558981806-ec527fa84c39?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+        @keyframes pulse-green {
+            0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7); }
+            70% { box-shadow: 0 0 0 15px rgba(37, 211, 102, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+        }
+        .whatsapp-float { animation: pulse-green 2s infinite; }
+    </style>
+</head>
+<body class="font-sans bg-brand-dark text-white antialiased selection:bg-brand-red selection:text-white">
+
+    <!-- Botão Flutuante do WhatsApp -->
+    <a href="https://wa.me/5577981422077?text=Olá,%20gostaria%20de%20solicitar%20uma%20coleta/entrega!" target="_blank" class="fixed bottom-6 right-6 bg-[#25D366] text-white w-16 h-16 rounded-full flex items-center justify-center text-3xl shadow-2xl z-50 whatsapp-float hover:bg-[#20bd5a] transition-colors duration-300">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Navbar -->
+    <nav class="fixed w-full z-40 bg-brand-dark/95 backdrop-blur-sm border-b border-white/10 transition-all duration-300" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex-shrink-0 flex flex-col justify-center">
+                    <a href="#" class="flex flex-col">
+                        <div class="text-2xl md:text-3xl font-black italic tracking-wider uppercase flex items-center gap-2">
+                            <span class="text-brand-red">Laecio</span> 
+                            <span class="text-white">Motoboy</span>
+                        </div>
+                        <span class="text-[10px] md:text-xs tracking-[0.2em] text-gray-400 font-semibold uppercase mt-1">Coletas e Entregas</span>
+                    </a>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#servicos" class="text-gray-300 hover:text-brand-red transition-colors font-medium">Serviços</a>
+                    <a href="#sobre" class="text-gray-300 hover:text-brand-red transition-colors font-medium">Sobre Nós</a>
+                    <a href="#galeria" class="text-gray-300 hover:text-brand-red transition-colors font-medium">Galeria</a>
+                    <a href="https://wa.me/5577981422077" target="_blank" class="bg-brand-red hover:bg-red-700 text-white px-6 py-2.5 rounded-full font-bold transition-all shadow-lg flex items-center gap-2">
+                        <i class="fab fa-whatsapp text-lg"></i> Solicitar Agora
+                    </a>
+                </div>
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-white p-2"><i class="fas fa-bars text-2xl"></i></button>
+                </div>
+            </div>
+        </div>
+        <!-- Menu Mobile -->
+        <div id="mobile-menu" class="hidden md:hidden bg-brand-gray border-b border-white/10 absolute w-full">
+            <div class="px-4 pt-2 pb-6 space-y-2">
+                <a href="#servicos" class="block px-3 py-3 text-base text-gray-300 hover:text-brand-red">Serviços</a>
+                <a href="#sobre" class="block px-3 py-3 text-base text-gray-300 hover:text-brand-red">Sobre Nós</a>
+                <a href="#galeria" class="block px-3 py-3 text-base text-gray-300 hover:text-brand-red">Galeria</a>
+                <a href="https://wa.me/5577981422077" target="_blank" class="block w-full text-center mt-4 bg-brand-red text-white px-6 py-3 rounded-md font-bold">
+                    <i class="fab fa-whatsapp mr-2"></i> (77) 98142-2077
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-pattern min-h-screen flex items-center pt-20 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 w-full py-20">
+            <div class="max-w-3xl">
+                <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-brand-gray/80 border border-brand-red/50 text-sm font-semibold mb-6">
+                    <span class="w-2 h-2 rounded-full bg-green-500 animate-pulse"></span>
+                    Disponível em Vitória da Conquista
+                </div>
+                <h1 class="text-5xl md:text-7xl font-black mb-6 leading-tight">
+                    SUA ENCOMENDA NO <span class="text-brand-red">DESTINO CERTO,</span> NO TEMPO EXATO.
+                </h1>
+                <p class="text-xl md:text-2xl text-gray-300 mb-10 max-w-2xl font-light">
+                    Serviço de motoboy especializado em coletas e entregas rápidas. Confiança e agilidade para o seu negócio.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="https://wa.me/5577981422077" target="_blank" class="bg-brand-red hover:bg-red-700 text-white text-center px-8 py-4 rounded-full font-bold text-lg flex items-center justify-center gap-3">
+                        <i class="fab fa-whatsapp text-2xl"></i> Chamar no WhatsApp
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="absolute bottom-0 w-full h-24 bg-gradient-to-t from-brand-dark to-transparent"></div>
+    </section>
+
+    <!-- Serviços Section -->
+    <section id="servicos" class="py-24 bg-brand-dark">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h3 class="text-3xl md:text-5xl font-bold">Nossos Serviços</h3>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="bg-brand-gray p-8 rounded-2xl border border-white/5">
+                    <div class="w-16 h-16 bg-brand-dark rounded-xl flex items-center justify-center mb-6"><i class="fas fa-box-open text-3xl text-brand-red"></i></div>
+                    <h4 class="text-xl font-bold mb-3">Pequenas Encomendas</h4>
+                    <p class="text-gray-400">Coleta e entrega de pacotes, presentes e pequenos volumes com máximo cuidado.</p>
+                </div>
+                <div class="bg-brand-gray p-8 rounded-2xl border border-white/5">
+                    <div class="w-16 h-16 bg-brand-dark rounded-xl flex items-center justify-center mb-6"><i class="fas fa-file-contract text-3xl text-brand-red"></i></div>
+                    <h4 class="text-xl font-bold mb-3">Documentos e Cartórios</h4>
+                    <p class="text-gray-400">Serviços bancários, entrega de contratos, processos e malotes empresariais com sigilo.</p>
+                </div>
+                <div class="bg-brand-gray p-8 rounded-2xl border border-white/5">
+                    <div class="w-16 h-16 bg-brand-dark rounded-xl flex items-center justify-center mb-6"><i class="fas fa-utensils text-3xl text-brand-red"></i></div>
+                    <h4 class="text-xl font-bold mb-3">Delivery Alimentício</h4>
+                    <p class="text-gray-400">Apoio a restaurantes e lanchonetes garantindo que o alimento chegue rápido.</p>
+                </div>
+                <div class="bg-brand-gray p-8 rounded-2xl border border-white/5">
+                    <div class="w-16 h-16 bg-brand-dark rounded-xl flex items-center justify-center mb-6"><i class="fas fa-motorcycle text-3xl text-brand-red"></i></div>
+                    <h4 class="text-xl font-bold mb-3">Coletas Avulsas</h4>
+                    <p class="text-gray-400">Esqueceu algo? Precisa buscar uma peça ou material com urgência? Nós resolvemos.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sobre Nós -->
+    <section id="sobre" class="py-24 bg-brand-gray relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="flex flex-col lg:flex-row items-center gap-16">
+                <div class="w-full lg:w-1/2 relative">
+                    <div class="absolute -inset-4 bg-brand-red/20 rounded-3xl transform rotate-3"></div>
+                    <img src="https://images.unsplash.com/photo-1613243142735-a7c87c934d40?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Motoboy trabalhando" class="relative rounded-3xl shadow-2xl object-cover h-[500px] w-full">
+                </div>
+                <div class="w-full lg:w-1/2">
+                    <h2 class="text-brand-red font-bold tracking-widest uppercase text-sm mb-2">Conheça o Laecio</h2>
+                    <h3 class="text-3xl md:text-5xl font-bold mb-6">Tradição e Agilidade nas ruas da Suíça Baiana</h3>
+                    <p class="text-gray-300 text-lg mb-6 leading-relaxed">
+                        Atuando em Vitória da Conquista, o <strong class="text-white">Laecio Motoboy</strong> nasceu da necessidade de oferecer um serviço de entregas que realmente respeitasse o tempo e a mercadoria do cliente.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Galeria Section -->
+    <section id="galeria" class="py-24 bg-brand-dark">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-brand-red font-bold tracking-widest uppercase text-sm mb-2">Nosso Dia a Dia</h2>
+                <h3 class="text-3xl md:text-5xl font-bold">Galeria de Entregas</h3>
+            </div>
+
+            <!-- As imagens vão aparecer automaticamente dentro desta DIV -->
+            <div id="galeria-container" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Imagens injetadas pelo JavaScript -->
+            </div>
+            
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-[#050505] pt-16 pb-8 border-t border-white/5">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12 mb-12">
+                <div>
+                    <div class="text-2xl font-black italic tracking-wider uppercase flex items-center gap-2 mb-4">
+                        <span class="text-brand-red">Laecio</span> 
+                        <span class="text-white">Motoboy</span>
+                    </div>
+                    <p class="text-gray-400 text-sm">A solução mais rápida e segura para suas entregas em Vitória da Conquista.</p>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold mb-6 uppercase tracking-wider text-sm">Contato</h4>
+                    <ul class="space-y-4 text-gray-400 text-sm">
+                        <li class="flex items-start gap-3">
+                            <i class="fab fa-whatsapp text-brand-red mt-1"></i>
+                            <div>
+                                <span class="block text-white font-medium">WhatsApp:</span>
+                                <a href="https://wa.me/5577981422077" class="hover:text-white transition-colors">(77) 98142-2077</a>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fas fa-file-invoice text-brand-red mt-1"></i>
+                            <div>
+                                <span class="block text-white font-medium">CNPJ:</span>
+                                60.087.844/0001-43
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- SCRIPT DA GALERIA -->
+    <script>
+        // Menu Mobile
+        document.getElementById('mobile-menu-btn').addEventListener('click', () => {
+            document.getElementById('mobile-menu').classList.toggle('hidden');
+        });
+        window.addEventListener('scroll', () => {
+            const navbar = document.getElementById('navbar');
+            if (window.scrollY > 10) {
+                navbar.classList.add('shadow-lg', 'bg-brand-dark');
+                navbar.classList.remove('bg-brand-dark/95');
+            } else {
+                navbar.classList.remove('shadow-lg', 'bg-brand-dark');
+                navbar.classList.add('bg-brand-dark/95');
+            }
+        });
+
+        /* =========================================================================
+           GALERIA AUTOMÁTICA - COLE TODOS OS LINKS DE UMA VEZ!
+           ========================================================================= */
+        
+        // 1. No Postimages, clique no botão de "Compartilhar" da sua Galeria.
+        // 2. Na lista que aparecer, encontre a caixa "Links diretos" (Direct links).
+        // 3. Copie todo o texto da caixa e cole exatamente entre as crases (`) abaixo:
+
+        const linksEmMassa = `
+https://i.postimg.cc/PJQyhP2L/Whats-App-Image-2026-05-23-at-14-23-07.jpg
+https://i.postimg.cc/3NT1PgC5/Whats-App-Image-2026-05-23-at-14-23-07-(1).jpg
+https://i.postimg.cc/gjHsdnNx/Whats-App-Image-2026-05-23-at-14-23-07-(2).jpg
+https://i.postimg.cc/PJQyhP2x/Whats-App-Image-2026-05-23-at-14-23-07-(3).jpg
+https://i.postimg.cc/3rXn2cY8/Whats-App-Image-2026-05-23-at-14-23-08.jpg
+https://i.postimg.cc/Yqt8RzCj/Whats-App-Image-2026-05-23-at-14-23-10-(1).jpg
+https://i.postimg.cc/Yqt8RzCv/Whats-App-Image-2026-05-23-at-14-23-10-(2).jpg
+https://i.postimg.cc/kX7wsvg4/Whats-App-Image-2026-05-23-at-14-23-10-(3).jpg
+https://i.postimg.cc/GhbzKxmy/Whats-App-Image-2026-05-23-at-14-23-10-(4).jpg
+https://i.postimg.cc/Dy756PwL/Whats-App-Image-2026-05-23-at-14-30-24.jpg
+https://i.postimg.cc/FshGpVHT/Whats-App-Image-2026-05-23-at-14-30-25.jpg
+https://i.postimg.cc/FshGpVHy/Whats-App-Image-2026-05-23-at-14-30-25-(1).jpg
+https://i.postimg.cc/X7nxLkYc/Whats-App-Image-2026-05-23-at-14-30-25-(2).jpg
+https://i.postimg.cc/m2TVjygj/Whats-App-Image-2026-05-23-at-14-30-25-(3).jpg
+https://i.postimg.cc/fTM5CfRH/Whats-App-Image-2026-05-23-at-14-30-25-(4).jpg
+https://i.postimg.cc/m2TVjygX/Whats-App-Image-2026-05-23-at-14-30-26-(1).jpg
+https://i.postimg.cc/7YqX9nZt/Whats-App-Image-2026-05-23-at-14-30-26-(2).jpg
+https://i.postimg.cc/tCDkMnsd/Whats-App-Image-2026-05-23-at-14-30-26-(3).jpg
+https://i.postimg.cc/TYQ045Kk/Whats-App-Image-2026-05-23-at-14-30-27.jpg
+
+
+        `;
+
+        // -------------------------------------------------------------------------
+        // O CÓDIGO ABAIXO PROCESSA TODOS OS LINKS AUTOMATICAMENTE
+        // -------------------------------------------------------------------------
+        const container = document.getElementById('galeria-container');
+        
+        // Separa os links por linha e filtra apenas os que são links válidos
+        const listaDeFotos = linksEmMassa.split('\n')
+                                         .map(link => link.trim())
+                                         .filter(link => link.startsWith('http'));
+
+        listaDeFotos.forEach((url, index) => {
+            const div = document.createElement('div');
+            div.className = 'relative group overflow-hidden rounded-xl h-64 shadow-lg border border-white/5';
+            div.innerHTML = `
+                <img src="${url}" alt="Entrega ${index + 1}" class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500">
+                <div class="absolute inset-0 bg-gradient-to-t from-brand-dark/90 via-black/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+                    <span class="text-white font-semibold text-lg border-l-4 border-brand-red pl-3">Serviço Realizado</span>
+                </div>
+            `;
+            container.appendChild(div);
+        });
+    </script>
+</body>
+</html>
